@@ -1,0 +1,102 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+.navbar {
+  background: none;
+}
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.color-nav {
+   background-color: #ffffff
+}
+
+.color-nav-text {
+  color: #7599b2;
+}
+.home-bg{
+  background-image: url(../public/gb-sm.jpg);
+  height: 60%;
+  height: 60vh;
+  position: relative;
+  background-size: cover;
+  background-position: top;
+  
+ 
+}
+
+.info-head {
+
+    color: #2196f3;
+    font-weight: 900;
+}
+.new-line {
+  padding-top: 08vh;
+}
+.new-line-btn {
+  padding-top: 10vh;
+}
+.cta-btn {
+  margin-right: 02vh;
+  background-color: #ff6e40;
+  color: #fff
+}
+
+.menu-btn {
+  margin-right: 02vh;
+  background-color: #2196f3;
+  color: #fff
+}
+.chk {
+  color: green;
+  font-size:x-large;
+}
+
+.abt {
+  color: #2196f3;;
+  font-size:100px;
+}
+.abt-header {
+  color: #2196f3;;
+  font-size:30px;
+ 
+  padding: 0px;
+  margin: 0px;
+
+}
+.abt-text {
+  
+  
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
